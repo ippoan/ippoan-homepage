@@ -1,0 +1,12 @@
+# 会社のサイト。今の worker (同じ名前) を置き換える
+name = "ippoan-homepage"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+[assets]
+directory = "public"
+
+[[routes]]
+pattern = "home.ippoan.org"
+custom_domain = true
